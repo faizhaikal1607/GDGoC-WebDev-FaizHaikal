@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Judul tab browser -->
+    <title>Olimpiade MSR XV</title>
+    <!-- Hubungkan file CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- <header> adalah tag semantik untuk bagian atas (kop) halaman -->
+    <header class="site-header">
+        <h1>OLIMPIADE MSR XV</h1>
+        <p class="tagline">
+            Olimpiade MSR (Mathematic, Science, Social, Religion) ke- XV Tingkat SMP/MTs Se- Jawa Timur
+        </p>
+    </header>
+
+    <!-- <main> menandakan konten utama dari halaman web -->
+    <main class="container">
+        <!-- <section> membagi halaman menjadi bagian-bagian atau seksi yang logis -->
+        <section class="card">
+            <h2>About the Event MSR</h2>
+            <p>
+                Olimpiade MSR (Mathematic, Science, Social, Religion) ke- XV Tingkat SMP/MTs Se- Jawa Timur. 
+                Olimpiade MSR ini dilaksanakan secara rutin setiap tahunnya oleh OSIS-MPK MAN 2 Lamongan
+            </p>
+        </section>
+
+        <section class="card">
+            <h2>Bidang Lomba</h2>
+            <!-- <ul> (Unordered List) untuk membuat daftar dengan bullet point -->
+            <ul>
+                <!-- <li> (List Item) adalah item di dalam daftar -->
+                <li>Mathematic</li>
+                <li>Science</li>
+                <li>Social</li>
+                <li>Religion</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Event Registration</h2>
+
+            <!-- <form> digunakan untuk membuat formulir input data -->
+            <form id="registration-form" class="form">
+                <!-- Dibungkus di dalam div agar elemen label dan input dapat ditata dengan CSS -->
+                <div class="form-group">
+                    <!-- <label> memberikan keterangan untuk elemen <input> -->
+                    <label for="name">Full Name</label>
+                    <input id="name" name="name" type="text" placeholder="Enter your name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <!-- type="email" otomatis memvalidasi apakah format input berupa email -->
+                    <input id="email" name="email" type="email" placeholder="Enter your email" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="level">Kelas</label>
+                    <!-- <select> membuat dropdown list -->
+                    <select id="level" name="level">
+                        <!-- <option> adalah pilihan-pilihan di dalam dropdown -->
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                    </select>
+                </div>
+
+                <div class="form-group form-group-inline">
+                    <label for="join-wa">
+                        <!-- type="checkbox" membuat kotak centang -->
+                        <input id="join-wa" name="join-wa" type="checkbox" />
+                        Join WhatsApp group
+                    </label>
+                </div>
+
+                <!-- tombol untuk men-submit (mengirim) form -->
+                <button type="submit" class="btn-primary">
+                    Register
+                </button>
+
+                <!-- Paragraf kosong untuk menampilkan pesan sukses atau error melalui JavaScript -->
+                <p id="error-message" class="message error"></p>
+                <p id="success-message" class="message success"></p>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Registered Participants</h2>
+            <!-- Bagian list ini kosong dan akan diisi secara dinamis menggunakan JavaScript -->
+            <ul id="participants-list" class="participants-list">
+                <!-- Filled by JavaScript -->
+            </ul>
+        </section>
+    </main>
+
+    <!-- <footer> berisi informasi tambahan di bagian bawah halaman -->
+    <footer class="site-footer">
+        <p>Moh. Faiz Haikal &copy; 2026. <small>Hak Cipta dilindungi</small> </p>
+    </footer>
+
+    <!-- Menghubungkan file JavaScript agar web menjadi interaktif -->
+    <script src="script.js"></script>
+</body>
+
+</html>
